@@ -1,7 +1,7 @@
-<h1 align="center">Hi, I'm Akash Damle 👋</h1>
+<h1 align="center">Hi, I'm Akash Damle</h1>
 
 <p align="center">
-  <b>Backend engineer · 8+ years</b><br>
+  <b>Backend engineer · 8+ years · author of <a href="https://github.com/code-kasha/sk8r">sk8r</a></b><br>
   Django first, with Node.js and TypeScript alongside. Typed API contracts, tests that run in CI,<br>
   and servers I provision, back up and upgrade myself.
 </p>
@@ -14,11 +14,11 @@
   <a href="https://www.akashdamle.in/Resume%28Long%29.pdf"><img src="https://img.shields.io/badge/R%C3%A9sum%C3%A9-full-555555?style=flat-square&logo=readdotcv&logoColor=white" alt="Full résumé"></a>
 </p>
 
-<p align="center">📍 Badlapur, India · Freelance since 2021 · 🟢 Open to remote backend roles</p>
+<p align="center">Badlapur, India · Freelance since 2021 · Open to remote backend roles</p>
 
 ---
 
-## ✨ New: sk8r
+## sk8r
 
 <p align="center">
   <a href="https://github.com/code-kasha/sk8r">
@@ -29,36 +29,61 @@
   </a>
 </p>
 
-<p align="center"><b>Keep your momentum.</b></p>
+<p align="center"><b>Your AI chats forget. Your project shouldn't.</b></p>
 
-[**sk8r**](https://github.com/code-kasha/sk8r) sets a project up so it actually runs: it works out what the project is, installs its dependencies, fills in local settings, adds run buttons to your editor and checks that the app really starts, all after one approval. It also keeps a short briefing up to date so the next AI session picks up where the last one stopped.
+[**sk8r**](https://akashdamle.in/sk8r) keeps your briefing, plan and next step in your project folder so you can start a fresh AI chat and pick up where you left off. Use one AI or several, in the cloud or on your computer. sk8r is free and runs locally. It’s made for T3 Code and works with Claude Code and Codex.
+
+Install with uv. You’ll also need Git and an AI tool that can edit local files.
 
 ```bash
 uv tool install sk8r
-sk8r run --dry-run   # see the whole plan; nothing is written or run
+uv tool update-shell
 ```
 
-Python 3.11+, standard library only at runtime · Linux, macOS, Windows · MIT · v1.0.1 on PyPI  
-→ [Repository](https://github.com/code-kasha/sk8r) · [Website](https://www.akashdamle.in/sk8r) · [Write-up](https://www.akashdamle.in/projects/sk8r)
+[![PyPI](https://img.shields.io/pypi/v/sk8r?style=flat-square)](https://pypi.org/project/sk8r/) [![CI](https://github.com/code-kasha/sk8r/actions/workflows/ci.yml/badge.svg)](https://github.com/code-kasha/sk8r/actions/workflows/ci.yml)
+
+Python 3.11+ · MIT
+Windows and Linux are tested on every release. macOS runs in automated CI only, with support pending a test on a real Mac.
+
+→ [Repository](https://github.com/code-kasha/sk8r) · [Website](https://akashdamle.in/sk8r) · [Write-up](https://www.akashdamle.in/projects/sk8r)
 
 ---
 
-## 🎯 Projects
+## Projects
 
-| Project | What it is | Stack |
-| --- | --- | --- |
-| 📡 [**Webhook Delivery**](https://github.com/code-kasha/webhook-delivery) | Signed webhooks with retries, replay and a full attempt history · [demo](https://webhook-delivery-demo.onrender.com/docs) · [write-up](https://www.akashdamle.in/projects/webhook-delivery) | Fastify · TypeScript · PostgreSQL |
-| 🧾 [**Operations API**](https://github.com/code-kasha/operations-api) | Staff, shifts, leave and payroll for a small organisation · [demo](https://operations-api-ji51.onrender.com/) · [write-up](https://www.akashdamle.in/projects/operations-api) | Django REST · PostgreSQL |
-| 🗂️ [**Lead Platform**](https://github.com/code-kasha/lead-platform) | Lead pipeline with role-based access and types generated from OpenAPI · [demo](https://lead-platform-c3mw.onrender.com/) · [write-up](https://www.akashdamle.in/projects/lead-platform) | Django REST · React · TypeScript |
-| 📮 [**bharat-post-dir**](https://github.com/code-kasha/bharat-post-dir) | India's postal directory (155,599 offices) as a lookup page, API and download · [demo](https://bharat-post-dir.onrender.com/) · [write-up](https://www.akashdamle.in/projects/bharat-post-dir) | Django REST · SQLite |
-| ⛽ [**Fuelora**](https://github.com/code-kasha/fuelora) | Fuel prices for India and the world, compared side by side, run locally · [write-up](https://www.akashdamle.in/projects/fuelora) | Python · HTMX · Tailwind |
-**Coming soon:** 🧭 **Crono**, a CRM that arrives already set up for how your business works (sales, agency, real estate or field services). Built in a private repo; one part will go online free for everyone.
+The write-ups cover how each project is built and why.
 
-<sub>Demos run on free hosting until late December 2026. Also built privately: <b>Rootstock</b> (a tested Django starter) and <b>Pro Meet Desk</b> (appointments for professionals in India).</sub>
+**[Webhook Delivery](https://github.com/code-kasha/webhook-delivery)** · Fastify · TypeScript · PostgreSQL
+[![CI](https://github.com/code-kasha/webhook-delivery/actions/workflows/ci.yml/badge.svg?branch=main)](https://github.com/code-kasha/webhook-delivery/actions/workflows/ci.yml)
+Signed webhooks with retries, replay and a full attempt history. Tested against a real PostgreSQL in CI on Node 22 and 24, plus a smoke test of the built image. [The design notes on explicit SQL](https://github.com/code-kasha/webhook-delivery/blob/main/docs/design.md).
+[Demo](https://webhook-delivery-demo.onrender.com/docs) · [Write-up](https://www.akashdamle.in/projects/webhook-delivery)
+
+**[Lead Platform](https://github.com/code-kasha/lead-platform)** · Django REST · React · TypeScript
+[![CI](https://github.com/code-kasha/lead-platform/actions/workflows/ci.yml/badge.svg)](https://github.com/code-kasha/lead-platform/actions/workflows/ci.yml)
+A lead pipeline with role-based access and TypeScript types generated from the OpenAPI schema. There are 99 backend and 74 frontend tests. CI fails if the schema or the generated types go stale.
+[Demo](https://lead-platform-c3mw.onrender.com/) · [Write-up](https://www.akashdamle.in/projects/lead-platform)
+
+**[Operations API](https://github.com/code-kasha/operations-api)** · Django REST · PostgreSQL
+[![CI](https://github.com/code-kasha/operations-api/actions/workflows/ci.yml/badge.svg)](https://github.com/code-kasha/operations-api/actions/workflows/ci.yml)
+Staff, shifts, leave and payroll for a small organisation. CI runs the tests, a Docker build and a smoke test on every push. [The architecture notes](https://github.com/code-kasha/operations-api/blob/main/docs/architecture.md) record the decisions and boundaries.
+[Demo](https://operations-api-ji51.onrender.com/) · [Write-up](https://www.akashdamle.in/projects/operations-api)
+
+**[bharat-post-dir](https://github.com/code-kasha/bharat-post-dir)** · Django REST · SQLite
+[![CI](https://github.com/code-kasha/bharat-post-dir/actions/workflows/ci.yml/badge.svg)](https://github.com/code-kasha/bharat-post-dir/actions/workflows/ci.yml)
+India's postal directory (155,599 offices) as a lookup page, API and one-file download. Tests use synthetic fixtures and never reach the network. [See measured response times.](https://github.com/code-kasha/bharat-post-dir/blob/main/docs/performance.md)
+[Demo](https://bharat-post-dir.onrender.com/) · [Write-up](https://www.akashdamle.in/projects/bharat-post-dir)
+
+**[Fuelora](https://github.com/code-kasha/fuelora)** · Python · HTMX · Tailwind
+Fuel prices for India and the world, compared side by side, run locally. Offline parser tests on small synthetic snippets, so no third-party page is stored in the repo.
+[Site](https://code-kasha.github.io/fuelora/) · [Write-up](https://www.akashdamle.in/projects/fuelora)
+
+**Coming soon:** **Crono**, a CRM that arrives already set up for how your business works (sales, agency, real estate or field services). Built in a private repo; one part will go online free for everyone.
+
+<sub>The four hosted demos are scheduled to end between 26 and 28 December 2026. Also built privately are <b>Rootstock</b> (a tested Django starter) and <b>Pro Meet Desk</b> (appointments for professionals in India).</sub>
 
 ---
 
-## 💼 Experience
+## Experience
 
 **Freelance Software Engineer** · Mar 2021 – Present  
 Built and self-host Django CRM systems for **27+ clients** (schools, clinics and small businesses): employee management, payroll, attendance and reporting. I own the backend on every engagement, from schema and API to provisioning, release and support.
@@ -82,7 +107,7 @@ Internal Django web apps, unit and database-level tests, CI/CD pipelines, and de
 
 ---
 
-## 🛠️ Stack
+## Stack
 
 ![Django](https://img.shields.io/badge/Django-092E20?style=flat-square&logo=django&logoColor=white)
 ![Python](https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white)
