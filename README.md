@@ -1,7 +1,7 @@
 <h1 align="center">Hi, I'm Akash Damle</h1>
 
 <p align="center">
-  <b>Backend engineer · 8+ years · author of <a href="https://github.com/code-kasha/sk8r">sk8r</a></b><br>
+  <b>Backend engineer · 8+ years · author of sk8r</b><br>
   Django first, with Node.js and TypeScript alongside. Typed API contracts, tests that run in CI,<br>
   and servers I provision, back up and upgrade myself.
 </p>
@@ -15,37 +15,6 @@
 </p>
 
 <p align="center">Badlapur, India · Freelance since 2021 · Open to remote backend roles</p>
-
----
-
-## sk8r
-
-<p align="center">
-  <a href="https://github.com/code-kasha/sk8r">
-    <picture>
-      <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/code-kasha/sk8r/main/assets/brand/logo-light.png">
-      <img alt="sk8r" src="https://raw.githubusercontent.com/code-kasha/sk8r/main/assets/brand/logo.png" width="320">
-    </picture>
-  </a>
-</p>
-
-<p align="center"><b>Your AI chats forget. Your project shouldn't.</b></p>
-
-[**sk8r**](https://akashdamle.in/sk8r) keeps your briefing, plan and next step in your project folder so you can start a fresh AI chat and pick up where you left off. Use one AI or several, in the cloud or on your computer. sk8r is free and runs locally. It’s made for T3 Code and works with Claude Code and Codex.
-
-Install with uv. You’ll also need Git and an AI tool that can edit local files.
-
-```bash
-uv tool install sk8r
-uv tool update-shell
-```
-
-[![PyPI](https://img.shields.io/pypi/v/sk8r?style=flat-square)](https://pypi.org/project/sk8r/) [![CI](https://github.com/code-kasha/sk8r/actions/workflows/ci.yml/badge.svg)](https://github.com/code-kasha/sk8r/actions/workflows/ci.yml)
-
-Python 3.11+ · MIT
-Windows and Linux are tested on every release. macOS runs in automated CI only, with support pending a test on a real Mac.
-
-→ [Repository](https://github.com/code-kasha/sk8r) · [Website](https://akashdamle.in/sk8r) · [Write-up](https://www.akashdamle.in/projects/sk8r)
 
 ---
 
